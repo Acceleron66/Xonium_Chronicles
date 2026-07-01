@@ -1,0 +1,24 @@
+{
+    "name": "Lewis",
+    "health": 100,
+    "max_health": 100,
+    "lives": 3,
+    "money": 50,
+    "engineering": 7,
+    "logic": 7,
+    "strength": 5,
+    "charisma": 5,
+    "book": 1,
+    "chapter": 1,
+    "location": "Home",
+    "relationships": {
+        "Max": 0,
+        "Berrek": 0,
+        "Genesis": 0,
+        "Anabara": 0
+    },
+    "flags": {},
+    "inventory": [],
+    "notes": [],
+    "clues": []
+}
