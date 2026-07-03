@@ -143,3 +143,15 @@ class Notebook:
             else:
 
                 print("Unknown command. Type 'help'.")
+
+    # ============================================================
+    # ADD NOTE
+    # ============================================================
+
+    def add(self, note):
+
+        if note not in self.notes:
+
+            self.notes.append(note)
+
+            print(f'Notebook updated: "{note}"')
